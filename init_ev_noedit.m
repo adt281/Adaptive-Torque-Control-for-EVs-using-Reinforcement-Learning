@@ -1,6 +1,9 @@
 function h = init_ev_noedit(model, Ts, t0, t1)
 load_system(model);
+
+set_param(model,'SimulationMode','normal');
 set_param(model,'FastRestart','off');
+
 
 % Patch undefined gain so sim runs without workspace vars
 try
