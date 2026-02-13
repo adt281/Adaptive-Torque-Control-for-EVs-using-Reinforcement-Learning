@@ -5,8 +5,9 @@ from env_ev_pedal import EVAccelEnv
 
 TEST_SCENARIO = "mixed"  # choose scenario to evaluate
 
-env = EVAccelEnv(scenarios=[TEST_SCENARIO], Ts=0.01, ep_time=5.0)
-model = PPO.load("ppo_ev_accel_test")
+env = EVAccelEnv(scenarios=[TEST_SCENARIO], Ts=0.01, ep_time=2.0)
+model = PPO.load("ppo_ev_accel_fast")
+
 
 obs, _ = env.reset()
 Treqs, Tes, ws, accs = [], [], [], []
